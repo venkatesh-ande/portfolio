@@ -4,12 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ande Venkateswararao — AI/ML Student & Developer</title>
+    <!-- Unique Font Pairing: Clash Display (Display) + Plus Jakarta Sans (Body) + JetBrains Mono (Code/Badges) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Clash Display:wght@700;800&display=swap" rel="stylesheet">
+    
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Clash Display"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
                     colors: {
                         dark: '#0a0f1d',
                         cardDark: '#111827',
@@ -22,9 +32,9 @@
     </script>
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, .brand-logo { font-family: 'Clash Display', sans-serif; }
         .glass-card {
             background: rgba(17, 24, 39, 0.7);
             backdrop-filter: blur(12px);
@@ -37,7 +47,7 @@
     <!-- Navbar -->
     <nav class="fixed top-0 left-0 w-full z-50 glass-card border-b border-gray-800/50">
         <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="text-xl font-bold bg-gradient-to-r from-accent to-accentPurple bg-clip-text text-transparent">
+            <a href="#" class="brand-logo text-lg md:text-xl font-extrabold tracking-tight bg-gradient-to-r from-accent to-accentPurple bg-clip-text text-transparent">
                 Ande Venkateswararao
             </a>
             <div class="hidden md:flex space-x-8 text-sm font-medium">
@@ -59,13 +69,13 @@
         <div class="absolute top-1/2 -right-40 w-96 h-96 bg-accentPurple/10 rounded-full blur-3xl pointer-events-none"></div>
         
         <div class="max-w-4xl mx-auto text-center z-10">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/20 text-xs font-semibold mb-6">
+            <div class="font-mono inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 text-accent border border-accent/20 text-xs font-medium tracking-wide mb-6">
                 <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span> B.Tech CSE (AI & ML) Student
             </div>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
                 Hi, I'm <span class="bg-gradient-to-r from-accent via-indigo-400 to-accentPurple bg-clip-text text-transparent">Ande Venkateswararao</span>
             </h1>
-            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-8">
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-8 leading-relaxed">
                 Passionate computer science student exploring Artificial Intelligence, Machine Learning, and building modern web apps.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
@@ -89,7 +99,7 @@
                 <i class="fa-solid fa-user-astronaut text-accent"></i> About Me
             </h2>
             <p class="text-gray-300 leading-relaxed text-base md:text-lg">
-                I am currently pursuing a Bachelor of Technology in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (<span class="text-accent font-semibold">B.Tech CSE AI-ML</span>) at <span class="text-white font-semibold">Sandip University, Nashik</span>. I love turning complex algorithmic ideas into functional code, building clean user interfaces, and continuously sharpening my development capabilities across programming languages and web technologies.
+                I am currently pursuing a Bachelor of Technology in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (<span class="font-mono text-accent font-semibold">B.Tech CSE AI-ML</span>) at <span class="text-white font-semibold">Sandip University, Nashik</span>. I love turning complex algorithmic ideas into functional code, building clean user interfaces, and continuously sharpening my development capabilities across programming languages and web technologies.
             </p>
         </div>
     </section>
@@ -102,28 +112,28 @@
             <div class="glass-card rounded-2xl p-6 border border-gray-800 hover:border-accent/40 transition">
                 <div class="text-accent text-xl mb-4"><i class="fa-solid fa-graduation-cap"></i></div>
                 <h3 class="font-bold text-lg mb-1">B.Tech in CSE (AI & ML)</h3>
-                <p class="text-sm text-accentPurple mb-3">Sandip University, Nashik</p>
-                <p class="text-xs text-gray-400">Current Study — Focusing on core computer science foundations, algorithms, data structures, and intelligent machine learning workflows.</p>
+                <p class="text-sm text-accentPurple font-medium mb-3">Sandip University, Nashik</p>
+                <p class="text-xs text-gray-400 leading-relaxed">Current Study — Focusing on core computer science foundations, algorithms, data structures, and intelligent machine learning workflows.</p>
             </div>
             <!-- Intermediate -->
             <div class="glass-card rounded-2xl p-6 border border-gray-800 hover:border-accent/40 transition">
                 <div class="text-accent text-xl mb-4"><i class="fa-solid fa-school"></i></div>
                 <h3 class="font-bold text-lg mb-1">Intermediate (MPC)</h3>
-                <p class="text-sm text-accentPurple mb-3">SR Junior College, Bhimavaram</p>
-                <div class="inline-block px-3 py-1 rounded bg-accent/10 text-accent font-bold text-sm mb-2">
+                <p class="text-sm text-accentPurple font-medium mb-3">SR Junior College, Bhimavaram</p>
+                <div class="font-mono inline-block px-3 py-1 rounded bg-accent/10 text-accent font-semibold text-sm mb-2">
                     86.4%
                 </div>
-                <p class="text-xs text-gray-400">Strong grounding in Mathematics, Physics, and Chemistry.</p>
+                <p class="text-xs text-gray-400 leading-relaxed">Strong grounding in Mathematics, Physics, and Chemistry.</p>
             </div>
             <!-- 10th Grade -->
             <div class="glass-card rounded-2xl p-6 border border-gray-800 hover:border-accent/40 transition">
                 <div class="text-accent text-xl mb-4"><i class="fa-solid fa-book-open"></i></div>
                 <h3 class="font-bold text-lg mb-1">Secondary School (10th)</h3>
-                <p class="text-sm text-accentPurple mb-3">Vidya Jyothi Merit School, Ganapavaram</p>
-                <div class="inline-block px-3 py-1 rounded bg-accent/10 text-accent font-bold text-sm mb-2">
+                <p class="text-sm text-accentPurple font-medium mb-3">Vidya Jyothi Merit School, Ganapavaram</p>
+                <div class="font-mono inline-block px-3 py-1 rounded bg-accent/10 text-accent font-semibold text-sm mb-2">
                     78.83%
                 </div>
-                <p class="text-xs text-gray-400">Built a solid academic foundation with distinction.</p>
+                <p class="text-xs text-gray-400 leading-relaxed">Built a solid academic foundation with distinction.</p>
             </div>
         </div>
     </section>
@@ -141,18 +151,18 @@
                     </div>
                     <h3 class="font-bold text-lg">Frontend Technologies</h3>
                 </div>
-                <div class="flex flex-wrap gap-3">
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                <div class="flex flex-wrap gap-3 font-mono">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-brands fa-html5 text-orange-400"></i> HTML
                     </span>
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-brands fa-css3-alt text-blue-400"></i> CSS
                     </span>
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
-                        <i class="fa-brands fa-js text-yellow-300"></i> JavaScript <span class="text-xs text-gray-400">(Basic)</span>
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
+                        <i class="fa-brands fa-js text-yellow-300"></i> JavaScript <span class="text-[11px] text-gray-400">(Basic)</span>
                     </span>
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
-                        <i class="fa-brands fa-react text-cyan-400"></i> React <span class="text-xs text-gray-400">(Basic)</span>
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
+                        <i class="fa-brands fa-react text-cyan-400"></i> React <span class="text-[11px] text-gray-400">(Basic)</span>
                     </span>
                 </div>
             </div>
@@ -165,14 +175,14 @@
                     </div>
                     <h3 class="font-bold text-lg">Programming Languages</h3>
                 </div>
-                <div class="flex flex-wrap gap-3">
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                <div class="flex flex-wrap gap-3 font-mono">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-solid fa-code text-yellow-500"></i> C
                     </span>
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-brands fa-java text-red-500"></i> Java
                     </span>
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-brands fa-python text-sky-400"></i> Python
                     </span>
                 </div>
@@ -186,11 +196,11 @@
                     </div>
                     <h3 class="font-bold text-lg">Tools & Version Control</h3>
                 </div>
-                <div class="flex flex-wrap gap-3">
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                <div class="flex flex-wrap gap-3 font-mono">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-brands fa-git-alt text-red-400"></i> Git
                     </span>
-                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-sm font-medium border border-gray-700 flex items-center gap-2">
+                    <span class="px-3.5 py-2 rounded-lg bg-gray-800/80 text-gray-200 text-xs font-medium border border-gray-700 flex items-center gap-2">
                         <i class="fa-brands fa-github text-gray-200"></i> GitHub
                     </span>
                 </div>
@@ -217,10 +227,10 @@
                 <div>
                     <div class="flex justify-between items-center mb-4">
                         <i class="fa-solid fa-brain text-2xl text-accent"></i>
-                        <span class="text-xs px-2.5 py-1 rounded-full bg-accent/10 text-accent font-medium">Python / AI</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-accent/10 text-accent font-medium">Python / AI</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">AI Dataset Classifier</h3>
-                    <p class="text-gray-400 text-sm mb-4">A Python pipeline utilizing machine learning algorithms to preprocess data and classify inputs efficiently.</p>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">A Python pipeline utilizing machine learning algorithms to preprocess data and classify inputs efficiently.</p>
                 </div>
                 <a href="https://github.com/Venkatesh-ande" target="_blank" class="text-sm font-semibold text-accent hover:text-sky-300 flex items-center gap-2">
                     Repository Link <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -232,10 +242,10 @@
                 <div>
                     <div class="flex justify-between items-center mb-4">
                         <i class="fa-solid fa-code text-2xl text-accentPurple"></i>
-                        <span class="text-xs px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-400 font-medium">C / DSA</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-400 font-medium">C / DSA</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">DSA Pointer Visualizer</h3>
-                    <p class="text-gray-400 text-sm mb-4">Custom linked list operations and dynamic memory management implementations built cleanly in C.</p>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Custom linked list operations and dynamic memory management implementations built cleanly in C.</p>
                 </div>
                 <a href="https://github.com/Venkatesh-ande" target="_blank" class="text-sm font-semibold text-accent hover:text-sky-300 flex items-center gap-2">
                     Repository Link <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -247,10 +257,10 @@
                 <div>
                     <div class="flex justify-between items-center mb-4">
                         <i class="fa-solid fa-globe text-2xl text-sky-400"></i>
-                        <span class="text-xs px-2.5 py-1 rounded-full bg-sky-500/15 text-sky-300 font-medium">HTML / CSS</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-sky-500/15 text-sky-300 font-medium">HTML / CSS</span>
                     </div>
                     <h3 class="text-xl font-bold mb-2">Student Portfolio App</h3>
-                    <p class="text-gray-400 text-sm mb-4">Modern responsive web portfolio template built with Tailwind CSS, HTML, and interactive JavaScript functionality.</p>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">Modern responsive web portfolio template built with Tailwind CSS, HTML, and interactive JavaScript functionality.</p>
                 </div>
                 <a href="https://github.com/Venkatesh-ande" target="_blank" class="text-sm font-semibold text-accent hover:text-sky-300 flex items-center gap-2">
                     Repository Link <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -264,7 +274,7 @@
         <div class="glass-card rounded-3xl p-8 md:p-12 border border-gray-800">
             <h2 class="text-2xl md:text-3xl font-bold mb-4">Let's Connect</h2>
             <p class="text-gray-400 mb-8 max-w-lg mx-auto">Have an exciting project idea, internship opportunity, or want to discuss AI & tech? Drop me an email or connect via LinkedIn!</p>
-            <a href="mailto:venkateswararaoa118@gmail.com" class="inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-accent text-dark font-bold hover:bg-sky-400 transition shadow-lg shadow-accent/20 mb-6">
+            <a href="mailto:venkateswararaoa118@gmail.com" class="font-mono inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-accent text-dark font-bold hover:bg-sky-400 transition shadow-lg shadow-accent/20 mb-6 text-sm md:text-base">
                 <i class="fa-solid fa-paper-plane"></i> venkateswararaoa118@gmail.com
             </a>
             <div class="flex justify-center gap-6 mt-4 text-2xl text-gray-400">
@@ -276,7 +286,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-8 text-center text-xs text-gray-500 border-t border-gray-900">
+    <footer class="py-8 text-center font-mono text-xs text-gray-500 border-t border-gray-900">
         <p>© 2026 Ande Venkateswararao. Built with passion & code.</p>
     </footer>
 
